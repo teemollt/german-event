@@ -143,13 +143,13 @@ export const content = {
       "bankInfoTitle": "Bankverbindung",
       "bankTransferTitle": "Überweisung / Bank Transfer",
       "bankDetails": "Kookmin Bank (KB): 098001-00-005911",
-      "bankAccountHolder": "(name: KGG)",
+      "bankAccountHolder": "(name: Koreanische Gesellschaft fuer Germanistik)",
       "internationalBankInfo": [
         "Bank: KOOKMIN BANK",
         "Address: 26, Gukjegeumyung-ro 8-gil, Yeongdeungpo-gu, Seoul, Korea",
         "Swift Code: CZNBKRSEXXX",
         "Account Number: 098001-00-005911",
-        "Name: KGG",
+        "Name: Koreanische Gesellschaft fuer Germanistik",
         "Phone: 028874274"
       ],
       "googleFormNoticeTitle": 'Wichtiger Hinweis: Online-Anmeldeformulare (Google Forms)',
@@ -394,13 +394,13 @@ export const content = {
       "bankInfoTitle": "Bank Information",
       "bankTransferTitle": "Bank Transfer Information",
       "bankDetails": "Kookmin Bank (KB): 098001-00-005911",
-      "bankAccountHolder": "(name: KGG)",
+      "bankAccountHolder": "(name: Koreanische Gesellschaft fuer Germanistik)",
       "internationalBankInfo": [
         "Bank: KOOKMIN BANK",
         "Address: 26, Gukjegeumyung-ro 8-gil, Yeongdeungpo-gu, Seoul, Korea",
         "Swift Code: CZNBKRSEXXX",
         "Account Number: 098001-00-005911",
-        "Name: KGG",
+        "Name: Koreanische Gesellschaft fuer Germanistik",
         "Phone: 028874274"
       ],
       "googleFormNoticeTitle": 'Important Notice: Online Registration Forms (Google Forms)',
